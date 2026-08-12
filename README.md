@@ -94,3 +94,5 @@ la relajación de aristas está mal.
 - [ ] el README explica **qué dominio eligieron y qué representa el costo**
 
 Ver `GUIA-TPO.md` para el paso a paso.
+
+Aplique ia para ayudarme a instalar las dependencias.
